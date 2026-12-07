@@ -165,8 +165,8 @@
         <div id="opciones-envio" style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 15px; display: none;">
             <p style="font-size: 11px; font-weight: bold; margin-bottom: 10px; letter-spacing: 1px; color: var(--texto-suave);">MÉTODO DE ENTREGA</p>
             <label style="display: block; font-size: 12px; margin-bottom: 5px; cursor: pointer;">
-                <input type="radio" name="tipo_envio" value="recogida" checked onchange="actualizarEnvio()">
-                Recoger en el Estudio (Gratis)
+                <input type="radio" name="tipo_envio" value="domicilio" checked onchange="actualizarEnvio()">
+                Envio Nacional (Gratis)
             </label>
             <label style="display: block; font-size: 12px; margin-bottom: 10px; cursor: pointer;">
                 <input type="radio" name="tipo_envio" value="domicilio" onchange="actualizarEnvio()">
@@ -360,13 +360,8 @@
             const tipo = document.querySelector('input[name="tipo_envio"]:checked').value;
             const campoDir = document.getElementById('campo-direccion');
             
-            if (tipo === 'domicilio') {
-                costoEnvio = 15000; 
-                campoDir.style.display = 'block';
-            } else {
-                costoEnvio = 0;
-                campoDir.style.display = 'none';
-            }
+            costoEnvio = 0; // El envío siempre es gratis
+            campoDir.style.display = (tipo === 'domicilio') ? 'block' : 'none';
             renderCart(); 
         }
 
