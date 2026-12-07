@@ -164,15 +164,11 @@
         <!-- NUEVA SECCIÓN DE ENVÍO -->
         <div id="opciones-envio" style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 15px; display: none;">
             <p style="font-size: 11px; font-weight: bold; margin-bottom: 10px; letter-spacing: 1px; color: var(--texto-suave);">MÉTODO DE ENTREGA</p>
-            <label style="display: block; font-size: 12px; margin-bottom: 5px; cursor: pointer;">
-                <input type="radio" name="tipo_envio" value="domicilio" checked onchange="actualizarEnvio()">
-                Envio Nacional (Gratis)
-            </label>
             <label style="display: block; font-size: 12px; margin-bottom: 10px; cursor: pointer;">
-                <input type="radio" name="tipo_envio" value="domicilio" onchange="actualizarEnvio()">
-                Envío Nacional ($15.000 COP)
+                <input type="radio" name="tipo_envio" value="domicilio" checked onchange="actualizarEnvio()">
+                Envío Nacional (Gratis)
             </label>
-            <div id="campo-direccion" style="display: none;">
+            <div id="campo-direccion" style="display: block;">
                 <input type="text" id="direccion-input" placeholder="Escribe tu Dirección, Barrio y Ciudad..." style="width: 100%; padding: 10px; font-size: 11px; border: 1px solid var(--color-cafe); font-family: 'Montserrat', sans-serif;">
             </div>
         </div>
